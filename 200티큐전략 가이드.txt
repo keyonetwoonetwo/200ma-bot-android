@@ -60,7 +60,9 @@ sh ~/storage/downloads/setup_final_line.sh
 
 ------운영과정-------- 
 
-# termux와 termux:boot를 자동절전 예외 앱으로 지정하기 
+# termux 유지시키기 영상을 참고, aquire wakelock으로 변경 (수정 2025. 12. 25.)
+
+# termux:boot를 자동절전 예외 앱으로 지정하기 
 
 발송이 안되거나 늦게와서 로그를 확인하고 싶다면
 - (TQQQ에 본인이입력한 티커 대문자) 
@@ -88,5 +90,6 @@ EX) TQQQ QLD 등 복수로 사용중이라 특정건만 지우고 싶다면?
 rm $HOME/삭제티커(대문자).py
 rm $HOME/삭제티커(대문자).log
 rm $HOME/prev_conditions_삭제티커(대문자).txt
+
 
 
